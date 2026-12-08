@@ -205,9 +205,15 @@ body[data-view="counters"] .count b { font-size:28px; }
 body[data-view="counters"] #closed-toggle { grid-column:1 / -1; justify-self:end; margin:0; }
 
 body[data-widget="true"] { width:auto; min-width:320px; }
-body[data-widget="true"] main { max-width:none; }
+body[data-widget="true"] main { max-width:none; padding:8px; }
 body[data-widget="true"] .view-switch,
-body[data-widget="true"] #open-widget { display:none; }
+body[data-widget="true"] #open-widget,
+body[data-widget="true"] #closed-tickets,
+body[data-widget="true"] [aria-labelledby="notes-heading"] { display:none; }
+body[data-widget="true"] header,
+body[data-widget="true"] #connection-status { display:none; }
+body[data-widget="true"]:has(.connection-status.error) header { display:flex; }
+body[data-widget="true"]:has(.connection-status.error) #connection-status { display:block; }
 </style></head><body data-widget="true">
 <main>
   <header>
