@@ -29,7 +29,7 @@ function selectView(view) {
 }
 registrationView.onclick = () => selectView('registration');
 countersView.onclick = () => selectView('counters');
-selectView(widgetMode || localStorage.getItem('my-work-view') === 'counters' ? 'counters' : 'registration');
+selectView(!widgetMode && localStorage.getItem('my-work-view') === 'counters' ? 'counters' : 'registration');
 $('open-widget').onclick = async () => {
  const button = $('open-widget'), status = $('widget-status');
  button.disabled = true;
